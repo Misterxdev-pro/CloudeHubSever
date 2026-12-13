@@ -8,7 +8,7 @@ const ADMIN_KEY = process.env.ADMIN_KEY;
 const ALLOWED = new Set([
   "admin_customer_delete", "admin_customer_get", "admin_customer_list",
   "admin_customer_messages", "admin_customer_reply", "admin_delete_post",
-  "admin_delete_redeem", "admin_redeem_list", "admin_set_ban",
+  "admin_delete_redeem", "admin_redeem_list", "admin_redeem_stats", "admin_set_ban",
   "admin_set_maintenance", "admin_set_premium", "admin_set_update",
   "admin_update_post", "admin_update_redeem", "admin_user_list",
   "create_post", "create_postch", "create_redeem",
